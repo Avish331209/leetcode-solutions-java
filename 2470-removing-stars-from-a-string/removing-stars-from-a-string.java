@@ -5,7 +5,9 @@ class Solution {
             char ch=s.charAt(i);
 
             if(ch=='*'){
+                if(!st.isEmpty()){
                 st.pop();
+            }
             }
             else{
                 st.push(ch);
